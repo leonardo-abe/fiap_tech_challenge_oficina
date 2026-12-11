@@ -267,7 +267,7 @@ flowchart LR
 | Pipeline de CI/CD | [`.github/workflows/ci-cd.yml`](.github/workflows/ci-cd.yml) |
 | **Destruir tudo (evitar cobrança no lab)** | [`infra/README.md`](infra/README.md#-destruir-tudo-importante--evita-cobrança-continuada-no-aws-academy) |
 
-### Collection da API e vídeo demonstrativo
+### Collection da API
 
 - **Collection completa das APIs**: [`docs/openapi.json`](docs/openapi.json) — especificação
   OpenAPI gerada direto do código (`app.openapi()`), sempre em sincronia com os endpoints
@@ -279,8 +279,6 @@ flowchart LR
   ao importar a collection, basta ajustar a variável de `base_url` para onde a API
   estiver rodando no momento (`http://localhost:8000` local, ou a URL do Load Balancer
   do deploy atual, disponível no resumo da execução do job `deploy` no GitHub Actions).
-- Vídeo demonstrativo (deploy, execução do CI/CD, consumo das APIs, escalabilidade via
-  HPA): _a preencher na entrega._
 
 ## Segurança
 
